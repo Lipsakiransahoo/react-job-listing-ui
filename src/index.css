@@ -1,0 +1,130 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+html ,
+body{
+  height: 100%;
+  width: 100%;
+}
+.parent{
+  min-height: 100vh;
+  width: 100%;
+  background-color: #252321;
+  padding: 30px;
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  
+}
+.card{
+  height: 330px;
+  width: 250px;
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 30px ;
+  display: flex;
+  flex-direction:column ;
+  justify-content: space-between;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+.card .top{
+  display: flex;
+  align-items: center;
+  justify-content:space-between ;
+  margin-bottom: 30px;
+}
+.top img{
+  height: 42px;
+  width: 42px;
+  border-radius: 50%;
+  border: 1px solid #dadada;
+  padding: 3px;
+  object-fit: contain;
+}
+.card:hover .top img {
+  transform: scale(1.05);
+}
+
+.top button{
+  display: flex;
+  align-items: center;
+  border: 1px solid #dadada;
+  padding:4px 8px;
+  font-size: 14px;
+  border-radius: 5px;
+  gap: 3px;
+  background-color: transparent;
+  color: #b1b1b1;
+} 
+
+.center h3{
+  font-size:17px;
+  font-weight: 500;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.center h3 span{
+  font-size: 9px;
+  font-weight: 400;
+  color: #8b8b8b; ;
+}
+.center h2{
+  font-size: 18px;
+  line-height: 1.3;
+  min-height: 48px; 
+  
+}
+.center .tag{
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+
+
+
+}
+
+.center .tag h4{
+  font-size: 12px;
+  background-color: #f1f1f1;
+  color:#111;
+  font-weight: 450;
+  padding: 4px 10px;
+  border-radius: 12px;
+
+}
+.bottom{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top:1.5px solid #b1b1b1 ;
+  padding-top: 15px;
+}
+.bottom button{
+  background-color:#111 ;
+  color: #fff;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  column-width: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.card button:hover {
+  background-color: #000;
+}
+
+.bottom h3{
+  font-size: 15px;
+
+}
+.bottom p{
+  font-size: 10px;
+  color: #8b8b8b;
+}
